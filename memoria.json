@@ -1,0 +1,37 @@
+[
+  {
+    "timestamp": "2025-11-19 14:25:57",
+    "total_gb": 23.71,
+    "disponivel_gb": 12.18,
+    "usado_gb": 11.53,
+    "percentual": 48.6
+  },
+  {
+    "timestamp": "2025-11-19 14:28:57",
+    "total_gb": 23.71,
+    "disponivel_gb": 12.48,
+    "usado_gb": 11.23,
+    "percentual": 47.4
+  },
+  {
+    "timestamp": "2025-11-19 14:52:26",
+    "total_gb": 23.71,
+    "disponivel_gb": 12.88,
+    "usado_gb": 10.83,
+    "percentual": 45.7
+  },
+  {
+    "timestamp": "2025-11-19 14:52:29",
+    "total_gb": 23.71,
+    "disponivel_gb": 12.88,
+    "usado_gb": 10.83,
+    "percentual": 45.7
+  },
+  {
+    "timestamp": "2025-11-19 14:52:30",
+    "total_gb": 23.71,
+    "disponivel_gb": 12.89,
+    "usado_gb": 10.82,
+    "percentual": 45.6
+  }
+]

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Monitor de Memória</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Monitor de Consumo de Memória</h1>
+        <p class="subtitle">
+            Dados coletados remotamente pelo script <code>memoria.py</code>.
+        </p>
+
+        <section class="cards">
+            <div class="card">
+                <h2>Total</h2>
+                <p id="mem-total">–</p>
+            </div>
+            <div class="card">
+                <h2>Disponível</h2>
+                <p id="mem-disponivel">–</p>
+            </div>
+            <div class="card">
+                <h2>Usada</h2>
+                <p id="mem-usada">–</p>
+            </div>
+            <div class="card">
+                <h2>Uso (%)</h2>
+                <p id="mem-percentual">–</p>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <h2>Barra de uso de memória</h2>
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <p id="ultima-atualizacao" class="timestamp">Última medição: –</p>
+        </section>
+
+        <section class="history">
+            <h2>Histórico de medições</h2>
+            <ul id="lista-historico"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
